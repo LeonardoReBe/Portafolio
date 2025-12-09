@@ -1,0 +1,209 @@
+        :root{
+            --paper-bg: #f5efe3;
+            --ink: #1b1b18;
+            --accent: #6b3f1f;
+            --rule: rgba(27,27,24,0.15);
+            --max-width: 980px;
+        }
+
+        /* Página y contenedor */
+        html,body{
+            height:100%;
+            margin:0;
+            background: linear-gradient(180deg, #e9e0d0 0%, var(--paper-bg) 40%);
+            color:var(--ink);
+            font-family: "Libre Baskerville", Georgia, serif;
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+        }
+
+        .page{
+            max-width:var(--max-width);
+            margin:32px auto;
+            background:var(--paper-bg);
+            padding:36px;
+            box-shadow: 0 10px 30px rgba(30,30,20,0.15);
+            border: 1px solid rgba(0,0,0,0.06);
+            border-top: 16px solid rgba(107,63,31,0.08);
+            position:relative;
+        }
+
+        /* Cabecera estilo victoriano */
+        .masthead{
+            text-align:center;
+            margin-bottom:18px;
+            position:relative;
+        }
+
+        .masthead h1{
+            font-family: "Cinzel", serif;
+            font-weight:700;
+            letter-spacing:6px;
+            text-transform:uppercase;
+            margin:0;
+            font-size:44px;
+            color:var(--accent);
+            text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+        }
+
+        .masthead .subtitle{
+            margin-top:6px;
+            font-size:12px;
+            letter-spacing:2px;
+            color: #5a4b3b;
+            text-transform:uppercase;
+        }
+
+        .masthead::before, .masthead::after{
+            content:"✦ ✦";
+            position:absolute;
+            top:50%;
+            transform:translateY(-50%);
+            color:rgba(107,63,31,0.12);
+            font-size:20px;
+            left:8px; right:auto;
+        }
+        .masthead::after{
+            content:"✦ ✦";
+            right:8px; left:auto;
+        }
+
+        /* Fecha y edición */
+        .meta{
+            text-align:center;
+            font-size:12px;
+            margin-top:10px;
+            color:#6a5a4a;
+            letter-spacing:1px;
+        }
+
+        /* Línea divisor victoriana */
+        .ornament{
+            height:8px;
+            border-top:4px solid var(--rule);
+            border-bottom:1px solid rgba(255,255,255,0.6);
+            margin:18px 0 22px;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.5);
+        }
+
+        /* Disposición de columnas y lead */
+        .content{
+            display:flex;
+            gap:26px;
+            align-items:flex-start;
+        }
+
+        .main{
+            flex:1 1 60%;
+            column-count:2;
+            column-gap:28px;
+            column-rule: 1px solid var(--rule);
+            font-size:16px;
+            line-height:1.55;
+            text-align:justify;
+        }
+
+        .main p{
+            margin:0 0 12px;
+        }
+
+        /* Letra capitular estilo antiguo */
+        .lead:first-letter{
+            float:left;
+            font-size:72px;
+            line-height:0.8;
+            margin-right:10px;
+            font-family:"Cinzel", serif;
+            color:var(--accent);
+            padding-top:6px;
+            text-shadow: 0 1px 0 rgba(255,255,255,0.5);
+        }
+
+        .byline{
+            font-variant:small-caps;
+            font-size:12px;
+            color:#4f4335;
+            margin-bottom:8px;
+        }
+
+        /* Columna lateral con anuncios */
+        .aside{
+            width:320px;
+            flex:0 0 320px;
+            background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+            padding:14px;
+            border-left:1px dashed rgba(27,27,24,0.06);
+            font-size:14px;
+        }
+
+        .aside h3{
+            margin:0 0 10px;
+            font-family:"Cinzel", serif;
+            font-size:18px;
+            color:var(--accent);
+            letter-spacing:1px;
+            text-transform:uppercase;
+        }
+
+        .ad{
+            border:1px solid rgba(27,27,24,0.06);
+            padding:10px;
+            margin-bottom:10px;
+            background:#fffaf6;
+            font-size:13px;
+            line-height:1.4;
+        }
+
+        .ad small{
+            display:block;
+            color:#6a5a4a;
+            margin-top:6px;
+            font-variant:small-caps;
+        }
+
+        /* Titulares y secciones */
+        h2{
+            font-family:"Cinzel", serif;
+            font-size:20px;
+            margin:6px 0 12px;
+            letter-spacing:2px;
+            text-transform:uppercase;
+            color:var(--accent);
+        }
+
+        .lead-head{
+            font-size:22px;
+            margin:0 0 10px;
+        }
+
+        .subhead{
+            font-style:italic;
+            color:#6d5f4f;
+            margin-bottom:6px;
+        }
+
+        /* Pie y notas */
+        .footer{
+            margin-top:22px;
+            border-top:1px solid var(--rule);
+            padding-top:12px;
+            font-size:13px;
+            color:#6a5a4a;
+            display:flex;
+            justify-content:space-between;
+            gap:16px;
+            flex-wrap:wrap;
+        }
+
+        .decor-line{
+            height:6px;
+            background:linear-gradient(90deg, rgba(107,63,31,0.12), rgba(0,0,0,0));
+            margin:10px 0;
+        }
+
+        /* Responsive */
+        @media (max-width:920px){
+            .content{flex-direction:column;}
+            .aside{width:100%;}
+            .main{column-count:1;}
+        }

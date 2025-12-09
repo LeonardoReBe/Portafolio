@@ -1,0 +1,42 @@
+hr{
+    color:black;
+    border: none;                  
+    border-top: 2px dashed black;
+    
+}
+.fotos-artistas{
+    display: flex;
+    flex-wrap: wrap;    
+}
+
+.fotos-artistas img{
+    padding: 5px;
+    border-radius: 20%;
+    width: 150px;
+}
+
+.artist-container {
+    margin-top: 20px;
+    display: flex;
+    align-items: flex-start;       
+    justify-content: space-between;
+    gap: 20px;                     
+    margin-bottom: 20px;
+}
+
+.artist-container img {
+    width: 150px;                  
+    border-radius: 15px;
+    object-fit: cover;
+    order: 1;                       
+}
+
+.artist-text {
+    flex: 1;                       
+    order: 2;                      
+}
+.flotante {
+  float: left;
+  margin: 0 20px 20px 0;
+  border-radius: 8px;
+}

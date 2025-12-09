@@ -1,0 +1,35 @@
+hr{
+    color:black;
+    border: none;                  
+    border-top: 2px dashed black;
+    margin-bottom: 1em;
+}
+.artist-container {
+  display: flex;
+  align-items: flex-start; 
+  justify-content: space-between; 
+  gap: 5px;
+}
+
+.artist-text {
+  flex: 1; 
+}
+
+.artist-container img {
+  width: 80px;
+  border-radius: 15px;
+  object-fit: cover; 
+}
+
+.fotos-arte{
+    display: flex;
+    flex-wrap: wrap;    
+}
+
+.fotos-arte img{
+    padding: 5px;
+    border-radius: 20%;
+    width: 150px;
+}
+
+

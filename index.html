@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leonardo Reta Berlanga | Portafolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">LRB</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#about">Sobre Mí</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <span class="greeting">Hola, soy</span>
+                <h1>Leonardo Reta Berlanga</h1>
+                <p class="subtitle">Estudiante de Ingeniería & Futuro Desarrollador Full Stack</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary">Ver Proyectos</a>
+                    <a href="#contact" class="btn secondary">Contáctame</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract geometric shape or placeholder for profile image -->
+                <div class="circle-bg"></div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">Sobre Mí</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            Soy Leonardo Reta Berlanga, estudiante de Ingeniería en la Universidad Politécnica de Victoria. 
+                            Me caracterizo por ser un profesional adaptable y meticuloso; una vez que comprendo a fondo los 
+                            requerimientos de un proyecto, tengo la capacidad de ejecutarlo con precisión y eficiencia.
+                        </p>
+                        <p>
+                            Mi objetivo principal es especializarme en el desarrollo Backend, dominando la arquitectura y 
+                            lógica del servidor, mientras mantengo competencias sólidas en Frontend para ofrecer soluciones 
+                            integrales y completas.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">2330090</span>
+                            <span class="stat-label">Matrícula</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">UPV</span>
+                            <span class="stat-label">Universidad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title">Habilidades</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fas fa-server"></i>
+                        <h3>Backend</h3>
+                        <p>Enfoque en lógica de servidor, bases de datos y APIs.</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Frontend</h3>
+                        <p>Creación de interfaces de usuario atractivas y funcionales.</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-brain"></i>
+                        <h3>Resolución de Problemas</h3>
+                        <p>Análisis detallado de requerimientos y ejecución precisa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Proyectos Destacados</h2>
+                <div class="projects-grid">
+                    <!-- Project 1: Act.2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background: linear-gradient(45deg, #FF6B6B, #EE5253);"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Actividad 2</h3>
+                            <p>Proyecto de práctica web.</p>
+                            <a href="Act.2/index.html" class="btn-link" target="_blank">Ver Proyecto <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Calculadora -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background: linear-gradient(45deg, #4834d4, #686de0);"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Calculadora</h3>
+                            <p>Aplicación web de calculadora funcional.</p>
+                            <a href="calculadora/cal.html" class="btn-link" target="_blank">Ver Proyecto <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Horario -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background: linear-gradient(45deg, #6ab04c, #badc58);"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Horario</h3>
+                            <p>Visualización de horario escolar.</p>
+                            <a href="Horario/horario.html" class="btn-link" target="_blank">Ver Proyecto <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Memorama -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background: linear-gradient(45deg, #f0932b, #ffbe76);"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Memorama</h3>
+                            <p>Juego de memoria interactivo.</p>
+                            <a href="Memorama/index.html" class="btn-link" target="_blank">Ver Proyecto <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Pedidos -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background: linear-gradient(45deg, #eb4d4b, #ff7979);"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Sistema de Pedidos</h3>
+                            <p>Gestión de pedidos (Actividad 3).</p>
+                            <a href="actividad3pedidos/leo.html" class="btn-link" target="_blank">Ver Proyecto <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 6: Carritos Gamer -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background: linear-gradient(45deg, #22a6b3, #7ed6df);"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Carritos Gamer</h3>
+                            <p>Sitio web temático de videojuegos/autos.</p>
+                            <a href="carritosgamer/index.html" class="btn-link" target="_blank">Ver Proyecto <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 7: Periodico -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background: linear-gradient(45deg, #be2edd, #e056fd);"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Periódico Digital</h3>
+                            <p>Maquetación de un periódico web.</p>
+                            <a href="periodico/index.html" class="btn-link" target="_blank">Ver Proyecto <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section footer-section">
+            <div class="container">
+                <h2 class="section-title">Contacto</h2>
+                <div class="contact-content">
+                    <p>¿Interesado en colaborar? ¡Hablemos!</p>
+                    <div class="contact-links">
+                        <a href="mailto:2330090@upv.edu.mx" class="contact-btn"><i class="fas fa-envelope"></i> 2330090@upv.edu.mx</a>
+                    </div>
+                    <p class="copyright">© 2025 Leonardo Reta Berlanga. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

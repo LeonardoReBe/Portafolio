@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/register.css">
+    <title>Register</title>
+</head>
+
+<body>
+    <header>
+        <div class="h-left">
+            <img src="images/ralogo_monogram.png" alt="no carga">
+            <p>Roux Academy<br>Art * Media * Design</p>
+        </div>
+        <div>
+            <h1>Roux Academy 2016 Art Conference</h1>
+            <p>
+                Join over 500 hundred of the most creative and brilliant minds of art colleges all around the world for five days of lectures by world-renowned art scholars and artists, and seven days and nights of gallery exhibits featuring the best in contemporary art, including painting, sculpture, and more, in the beautiful halls of Hotel Contempo in the heart of Seattle.
+            </p>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <a href="index.html"><li>Home</li></a>
+            <a href="artists.html"><li>Artist</li></a>
+            <a href="schedule.html"><li>Schedule</li></a>
+            <a href="venue.html"><li>Venue/Travel</li></a>
+            <a href="register.html"><li>Register</li></a>
+        </ul>
+    </nav>
+    <div class="contenedor">
+        <main>
+            <h1>Register</h1>
+            <br><br>
+           <p>To attend the Roux Academy 2016 Contemporary Art Conference, please complete the information below.</p>
+
+            <form action="#" method="post">
+                <h3>Personal Info</h3>
+
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" placeholder="Last, First" required>
+
+                <label for="company">Company Name</label>
+                <input type="text" id="company" name="company">
+
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+
+                <label>Requestion Type</label>
+                <input type="radio" id="question" name="request" value="question">
+                <label for="question" style="display:inline;">Question</label><br>
+                <input type="radio" id="comment" name="request" value="comment">
+                <label for="comment" style="display:inline;">Comment</label>
+
+                <label for="comment-text">Comment</label>
+                <textarea id="comment-text" name="comment"></textarea>
+
+                <input type="checkbox" id="subscribe" name="subscribe">
+                <label for="subscribe" style="display:inline;">Subscribe to our mailing list?</label>
+
+                <label for="source">How did you hear about us?</label>
+                <select id="source" name="source">
+                <option value="">Choose...</option>
+                <option value="friend">A Friend</option>
+                <option value="facebook">Facebook</option>
+                <option value="twitter">Twitter</option>
+                </select>
+
+                <button type="submit">Submit</button>
+            </form>
+                
+        </main>
+        <aside>
+            <h1>Featured Artist</h1>
+            <p>Each year, nine individuals are honored as Featured Artists - each being granted
+            his or her own exhibit hall to display entire collections or themed pieces. Each
+            Featured Artist has an opportunity to speak at the conference to share his or her
+            vision, perspective, and techniques with conference attendees.</p>
+             <div class="fotos-artistas">
+                    <img src="images/artists/Barot_Bellingham_tn.jpg">
+                    <img src="images/artists/Constance_Smith_tn.jpg">
+                    <img src="images/artists/Hassum_Harrod_tn.jpg">
+                    <img src="images/artists/Hillary_Goldwynn_tn.jpg">
+                    <img src="images/artists/Jennifer_Jerome_tn.jpg">
+                    <img src="images/artists/Jonathan_Ferrar_tn.jpg">
+                    <img src="images/artists/LaVonne_LaRue_tn.jpg">
+                    <img src="images/artists/Riley_Rewington_tn.jpg">
+                    <img src="images/artists/Xhou_Ta_tn.jpg">
+                </div>
+                <a class="enlace-negro" href="artist.html">View Artist Info >></a>
+           
+        </aside>
+    </div>
+    <footer>
+        <div class="f-left">
+            <img src="images/ralogo_monogram.png" alt="no carga">
+            <p>Join over 500 hundred of the most creative and brilliant minds of art colleges all
+            around the world for three days of lectures by world-renowned art scholars and
+            artists.</p>
+        </div>
+        <div class="f-right">
+            <p>About the Roux Academy | privacy poilicy | visit our webste</p>
+        </div>
+    </footer>
+</body>
+</html>

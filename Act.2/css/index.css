@@ -1,0 +1,18 @@
+
+.fotos-artistas{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.fotos-artistas img{
+    padding: 10px;
+    border-radius: 20%;
+}
+.flotante {
+  float: left;
+  margin: 0 20px 20px 0;
+  border-radius: 8px;
+}
+
+
+

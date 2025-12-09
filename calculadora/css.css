@@ -1,0 +1,68 @@
+/* estilos.css */
+
+body {
+  background-color: #f0f8ff; /* azul muy claro */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.calculator {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  width: 320px;
+}
+
+.display {
+  background-color: #e6f2ff;
+  color: #333;
+  font-size: 2rem;
+  text-align: right;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  overflow-x: auto;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  padding: 15px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #dbeeff;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #c0e0ff;
+}
+
+button:active {
+  background-color: #a6d4ff;
+}
+
+button.operator {
+  background-color: #b3d9ff;
+}
+
+button.backspace {
+  font-weight: bold;
+  background-color: #ffdddd;
+}
+
+button.equal {
+  background-color: #a6f1c6;
+}
